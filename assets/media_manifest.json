@@ -1,0 +1,83 @@
+{
+  "method_figure": "Method figure from the paper, rendered without changes",
+  "clips": [
+    {
+      "route_id": "H2_named_v3_29",
+      "scene": "Multi-room residence",
+      "slug": "residence",
+      "release": "PA-VAT_v1_20261115",
+      "seed": 11,
+      "view": "simulated onboard RGB",
+      "playback_speed": 1.0,
+      "includes_initialization": true,
+      "video": "assets/videos/residence.mp4",
+      "poster": "assets/images/residence.jpg",
+      "duration_s": 16.12,
+      "bytes": 597102,
+      "sha256": "9a9d1c30dbcdca4188e401f3c5002db3c194fd10f5613adbbb35e84097174280",
+      "run_outcome": {
+        "arrived": true,
+        "collision_episode": false
+      }
+    },
+    {
+      "route_id": "M1_30",
+      "scene": "Office interior",
+      "slug": "office",
+      "release": "PA-VAT_v1_20261115",
+      "seed": 11,
+      "view": "simulated onboard RGB",
+      "playback_speed": 1.0,
+      "includes_initialization": true,
+      "video": "assets/videos/office.mp4",
+      "poster": "assets/images/office.jpg",
+      "duration_s": 48.6,
+      "bytes": 2838315,
+      "sha256": "61a5a149b7d26d7503e027f24a82186f214d81498036cb64407ed8dca7175764",
+      "run_outcome": {
+        "arrived": true,
+        "collision_episode": false
+      }
+    },
+    {
+      "route_id": "H3_R1_17",
+      "scene": "Parking garage",
+      "slug": "parking",
+      "release": "PA-VAT_v1_20261115",
+      "seed": 11,
+      "view": "simulated onboard RGB",
+      "playback_speed": 1.0,
+      "includes_initialization": true,
+      "video": "assets/videos/parking.mp4",
+      "poster": "assets/images/parking.jpg",
+      "duration_s": 42.52,
+      "bytes": 3874872,
+      "sha256": "14445d5aa4930f56e16722d3154c41205e8d031a00e30c13bd125711d8f5f416",
+      "run_outcome": {
+        "arrived": true,
+        "collision_episode": false
+      }
+    },
+    {
+      "route_id": "E2_S2_23",
+      "scene": "Park courtyard",
+      "slug": "courtyard",
+      "release": "PA-VAT_v1_20261115",
+      "seed": 11,
+      "view": "simulated onboard RGB",
+      "playback_speed": 1.0,
+      "includes_initialization": true,
+      "video": "assets/videos/courtyard.mp4",
+      "poster": "assets/images/courtyard.jpg",
+      "duration_s": 54.24,
+      "bytes": 7159150,
+      "sha256": "1dcb0ce41a66d82457cd5b4f7c233c78ea00dd9c09285417fd26cf80de297764",
+      "run_outcome": {
+        "arrived": true,
+        "collision_episode": false
+      }
+    }
+  ],
+  "preview": "Four 3-second excerpts at 1x simulation-time pacing, 6 fps; full recordings linked separately",
+  "selection": "Selected successful qualitative examples; aggregate results are reported separately"
+}

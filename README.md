@@ -4,9 +4,24 @@
 
 PA-VAT is a human-following framework that combines RGB-D perception, human-motion forecasting, and task-aware viewpoint planning for a quadruped robot. It evaluates future body observations by how much they reduce uncertainty in the following state, alongside motion and obstacle costs.
 
-This repository currently hosts the project overview and reported experimental results. Code and model release details will be announced here.
+[Method overview](#method-overview) · [Representative videos](#representative-videos) · [Simulation results](#simulation-evaluation) · [Physical evaluation](#physical-robot-evaluation) · [中文简介](#中文简介)
 
-## Method
+**270 simulation episodes across nine scenes · 1,405 transfer episodes · 18 paired physical trials per method**
+
+<p align="center">
+  <a href="#representative-videos"><img src="assets/images/following_preview.gif" width="480" alt="PA-VAT onboard simulation preview: residence, office, parking garage, and courtyard"></a>
+</p>
+
+*Preview: four 3-second excerpts, in the order residence → office → parking garage → courtyard, at 1× simulation-time pacing. Full recordings are linked below.*
+
+This repository hosts the project overview, method diagram, selected demonstration recordings, and reported experimental results. Code and model release details will be announced here.
+
+## Method overview
+
+[![PA-VAT method: human forecasting, candidate observations, sequential task risk, and MPPI control](assets/images/method_overview.png)](assets/images/method_overview.png)
+
+*Method diagram from the paper. Select the image to view it at full resolution.*
+
 
 The central question is which future observations will help the robot keep following, especially as a person turns or passes an occluder. Visible-joint count alone does not describe the constraints that an observation provides on the following state.
 
@@ -14,6 +29,43 @@ The central question is which future observations will help the robot keep follo
 2. **Forecast global motion and articulation.** A learned GRU pelvis predictor estimates future global displacement. SkeletonDiffusion forecasts pelvis-relative joint motion. The aligned forecasts supply both the following reference and future joint geometry.
 3. **Evaluate candidate viewpoints.** An actuator-response model rolls out robot and camera motion. Joint projections, local depth evidence, and measurement geometry determine expected observation updates.
 4. **Plan using sequential task risk.** Covariance propagation accounts for pose-prediction errors, cross-joint correlations, and observation timing. MPPI combines the remaining following-position uncertainty with tracking, control, and obstacle costs to select commands.
+
+## Representative videos
+
+Selected onboard-camera recordings from the frozen PA-VAT release illustrate following through connected indoor spaces, turns around parking rows, and an outdoor courtyard. All four runs completed their routes with no collision event recorded. These are selected qualitative examples; benchmark-wide results are summarized separately below.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Multi-room residence</strong><br>
+      <a href="assets/videos/residence.mp4"><img src="assets/images/residence.jpg" width="400" alt="Onboard view while following a person through connected rooms"></a><br>
+      <a href="assets/videos/residence.mp4">▶ Open full recording</a><br>
+      <code>H2_named_v3_29</code> · 16.1 s
+    </td>
+    <td width="50%" align="center">
+      <strong>Office interior</strong><br>
+      <a href="assets/videos/office.mp4"><img src="assets/images/office.jpg" width="400" alt="Onboard following through an office interior and connecting corridor"></a><br>
+      <a href="assets/videos/office.mp4">▶ Open full recording</a><br>
+      <code>M1_30</code> · 48.6 s
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Parking garage</strong><br>
+      <a href="assets/videos/parking.mp4"><img src="assets/images/parking.jpg" width="400" alt="Onboard following between parked vehicles and structural columns"></a><br>
+      <a href="assets/videos/parking.mp4">▶ Open full recording</a><br>
+      <code>H3_R1_17</code> · 42.5 s
+    </td>
+    <td width="50%" align="center">
+      <strong>Park courtyard</strong><br>
+      <a href="assets/videos/courtyard.mp4"><img src="assets/images/courtyard.jpg" width="400" alt="Onboard following along connected courtyard paths"></a><br>
+      <a href="assets/videos/courtyard.mp4">▶ Open full recording</a><br>
+      <code>E2_S2_23</code> · 54.2 s
+    </td>
+  </tr>
+</table>
+
+**Recording details.** All videos show simulation RGB from the onboard camera, including initialization. Full recordings preserve the source's simulation-time pacing (1×); they are compressed for web delivery without changing the control sequence. The loop above is an excerpt preview. [Media metadata](assets/media_manifest.json) records route identifiers, release, seed, durations, and file hashes. These recordings are distinct from the physical robot trials reported below.
 
 ## Simulation evaluation
 
