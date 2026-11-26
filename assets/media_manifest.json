@@ -18,7 +18,8 @@
       "run_outcome": {
         "arrived": true,
         "collision_episode": false
-      }
+      },
+      "playback_url": "https://github.com/user-attachments/assets/1d5b191a-9681-4691-9450-784a5d551841"
     },
     {
       "route_id": "M1_30",
@@ -37,7 +38,8 @@
       "run_outcome": {
         "arrived": true,
         "collision_episode": false
-      }
+      },
+      "playback_url": "https://github.com/user-attachments/assets/fcf073f2-0cf1-4416-ada1-45b138cbaec9"
     },
     {
       "route_id": "H3_R1_17",
@@ -56,7 +58,8 @@
       "run_outcome": {
         "arrived": true,
         "collision_episode": false
-      }
+      },
+      "playback_url": "https://github.com/user-attachments/assets/fa852a52-9a3a-46ae-a9e5-9f7ef137dcf4"
     },
     {
       "route_id": "E2_S2_23",
@@ -75,7 +78,8 @@
       "run_outcome": {
         "arrived": true,
         "collision_episode": false
-      }
+      },
+      "playback_url": "https://github.com/user-attachments/assets/8e353010-83de-4b38-a19d-20eb7b41c885"
     }
   ],
   "preview": "Four 3-second excerpts at 1x simulation-time pacing, 6 fps; full recordings linked separately",
