@@ -38,32 +38,59 @@ Selected onboard-camera recordings from the frozen PA-VAT release illustrate fol
   <tr>
     <td width="50%" align="center">
       <strong>Multi-room residence</strong><br>
-      <a href="assets/videos/residence.mp4"><img src="assets/images/residence.jpg" width="400" alt="Onboard view while following a person through connected rooms"></a><br>
-      <a href="assets/videos/residence.mp4">▶ Open full recording</a><br>
+      <a href="https://github.com/user-attachments/assets/1d5b191a-9681-4691-9450-784a5d551841"><img src="assets/images/residence.jpg" width="400" alt="Onboard view while following a person through connected rooms"></a><br>
+      <a href="https://github.com/user-attachments/assets/1d5b191a-9681-4691-9450-784a5d551841">▶ Open full recording</a><br>
       <code>H2_named_v3_29</code> · 16.1 s
     </td>
     <td width="50%" align="center">
       <strong>Office interior</strong><br>
-      <a href="assets/videos/office.mp4"><img src="assets/images/office.jpg" width="400" alt="Onboard following through an office interior and connecting corridor"></a><br>
-      <a href="assets/videos/office.mp4">▶ Open full recording</a><br>
+      <a href="https://github.com/user-attachments/assets/fcf073f2-0cf1-4416-ada1-45b138cbaec9"><img src="assets/images/office.jpg" width="400" alt="Onboard following through an office interior and connecting corridor"></a><br>
+      <a href="https://github.com/user-attachments/assets/fcf073f2-0cf1-4416-ada1-45b138cbaec9">▶ Open full recording</a><br>
       <code>M1_30</code> · 48.6 s
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <strong>Parking garage</strong><br>
-      <a href="assets/videos/parking.mp4"><img src="assets/images/parking.jpg" width="400" alt="Onboard following between parked vehicles and structural columns"></a><br>
-      <a href="assets/videos/parking.mp4">▶ Open full recording</a><br>
+      <a href="https://github.com/user-attachments/assets/fa852a52-9a3a-46ae-a9e5-9f7ef137dcf4"><img src="assets/images/parking.jpg" width="400" alt="Onboard following between parked vehicles and structural columns"></a><br>
+      <a href="https://github.com/user-attachments/assets/fa852a52-9a3a-46ae-a9e5-9f7ef137dcf4">▶ Open full recording</a><br>
       <code>H3_R1_17</code> · 42.5 s
     </td>
     <td width="50%" align="center">
       <strong>Park courtyard</strong><br>
-      <a href="assets/videos/courtyard.mp4"><img src="assets/images/courtyard.jpg" width="400" alt="Onboard following along connected courtyard paths"></a><br>
-      <a href="assets/videos/courtyard.mp4">▶ Open full recording</a><br>
+      <a href="https://github.com/user-attachments/assets/8e353010-83de-4b38-a19d-20eb7b41c885"><img src="assets/images/courtyard.jpg" width="400" alt="Onboard following along connected courtyard paths"></a><br>
+      <a href="https://github.com/user-attachments/assets/8e353010-83de-4b38-a19d-20eb7b41c885">▶ Open full recording</a><br>
       <code>E2_S2_23</code> · 54.2 s
     </td>
   </tr>
 </table>
+
+### Play the recordings
+
+**Multi-room residence · H2_named_v3_29 · 16.1 s**
+
+https://github.com/user-attachments/assets/1d5b191a-9681-4691-9450-784a5d551841
+
+<details>
+<summary>Office interior · M1_30 · 48.6 s — expand to play</summary>
+
+https://github.com/user-attachments/assets/fcf073f2-0cf1-4416-ada1-45b138cbaec9
+
+</details>
+
+<details>
+<summary>Parking garage · H3_R1_17 · 42.5 s — expand to play</summary>
+
+https://github.com/user-attachments/assets/fa852a52-9a3a-46ae-a9e5-9f7ef137dcf4
+
+</details>
+
+<details>
+<summary>Park courtyard · E2_S2_23 · 54.2 s — expand to play</summary>
+
+https://github.com/user-attachments/assets/8e353010-83de-4b38-a19d-20eb7b41c885
+
+</details>
 
 **Recording details.** All videos show simulation RGB from the onboard camera, including initialization. Full recordings preserve the source's simulation-time pacing (1×); they are compressed for web delivery without changing the control sequence. The loop above is an excerpt preview. [Media metadata](assets/media_manifest.json) records route identifiers, release, seed, durations, and file hashes. These recordings are distinct from the physical robot trials reported below.
 
